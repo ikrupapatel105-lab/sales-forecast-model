@@ -1,0 +1,3 @@
+Data up to: 2027-01
+Baseline     MAPE 11.51%  RMSE 17.99
+Holt-Winters MAPE 3.08%  RMSE 5.37
